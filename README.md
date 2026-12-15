@@ -31,6 +31,6 @@ I am a **Data Analyst** with over **8 years of quantitative research experience*
 ---
 
 ### 📫 Let's Connect
-* **LinkedIn:** [linkedin.com/in/axeljrizzo](https://www.linkedin.com/in/axeljrizzo/)[cite: 3, 6]
-* **Email:** axeljrizzo@gmail.com[cite: 3, 5, 6]
-* **Location:** Buenos Aires, Argentina (Open to remote & hybrid opportunities)[cite: 5]
+* **LinkedIn:** [linkedin.com/in/axeljrizzo](https://www.linkedin.com/in/axeljrizzo/)
+* **Email:** axeljrizzo@gmail.com
+* **Location:** Buenos Aires, Argentina (Open to remote & hybrid opportunities)
